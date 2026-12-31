@@ -1,6 +1,0 @@
-pass
-
-Dharshu@123
-
-VITE_SUPABASE_URL=https://lhshdcajzfuinymcuety.supabase.co
-VITE_SUPABASE_PUBLISHABLE_KEY=sb_publishable_mTpQ4bW-wNxb8PMm2H2LBw__ISvUBMJ
